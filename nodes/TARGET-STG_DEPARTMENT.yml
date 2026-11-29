@@ -1,0 +1,116 @@
+fileVersion: 1
+id: 7b0da519-3b5d-4ec7-8b6a-b7b492220caa
+name: STG_DEPARTMENT
+operation:
+  config:
+    insertStrategy: INSERT
+    postSQL: ""
+    preSQL: ""
+    testsEnabled: true
+    truncateBefore: true
+  database: ""
+  deployEnabled: true
+  description: ""
+  isMultisource: false
+  locationName: TARGET
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: bb4fa93a-eafc-4c6f-ae58-a2b5c7fb5c85
+          stepCounter: 7b0da519-3b5d-4ec7-8b6a-b7b492220caa
+        config: {}
+        dataType: NUMBER(3,0)
+        description: ""
+        name: DEPT_ID
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 61fe1c9c-10fe-4372-b609-b6c98c84b9b5
+                stepCounter: d44b3232-6d72-468c-b017-4625279c5820
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 5d98e3ee-f112-4b5e-8b24-3e62c329800b
+          stepCounter: 7b0da519-3b5d-4ec7-8b6a-b7b492220caa
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: DEPT_NAME
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 5a2c127e-4d13-46e0-adaf-021b15e85eca
+                stepCounter: d44b3232-6d72-468c-b017-4625279c5820
+            transform: UPPER(TRIM("DEPT_NAME"))
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: fa477bee-250e-4da6-af43-4d7fa607d9f0
+          stepCounter: 7b0da519-3b5d-4ec7-8b6a-b7b492220caa
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: LOCATION
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 7a6611ad-4d98-4ce4-82a0-878766a6ed41
+                stepCounter: d44b3232-6d72-468c-b017-4625279c5820
+            transform: TRIM("LOCATION")
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 7b74d5ac-be5a-45f0-9b94-03c8d1693ca9
+          stepCounter: 7b0da519-3b5d-4ec7-8b6a-b7b492220caa
+        config: {}
+        dataType: TIMESTAMP_NTZ(9)
+        description: ""
+        name: MODIFIED_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 891486b2-4759-409c-a850-dc17946062a1
+                stepCounter: d44b3232-6d72-468c-b017-4625279c5820
+            transform: ""
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 6d6e24bc-7b21-4d27-8a01-d1f332cc4e3d
+          stepCounter: 7b0da519-3b5d-4ec7-8b6a-b7b492220caa
+        config: {}
+        dataType: TIMESTAMP_NTZ
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: LOAD_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: CURRENT_TIMESTAMP()
+        systemColumnType: None
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases:
+          RAW_DEPARTMENT: d44b3232-6d72-468c-b017-4625279c5820
+        customSQL:
+          customSQL: ""
+        dependencies:
+          - locationName: SRC
+            nodeName: RAW_DEPARTMENT
+        join:
+          joinCondition: FROM {{ ref('SRC', 'RAW_DEPARTMENT') }} "RAW_DEPARTMENT"
+        name: STG_DEPARTMENT
+        noLinkRefs: []
+  name: STG_DEPARTMENT
+  overrideSQL: false
+  schema: ""
+  sqlType: Stage
+  type: sql
+  version: 1
+type: Node

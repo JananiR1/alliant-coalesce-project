@@ -1,0 +1,254 @@
+fileVersion: 1
+id: 10d8c103-5564-4c9a-b300-2ec3323e1aaa
+name: STG_EMPLOYEE_DEPARTMENT
+operation:
+  config:
+    insertStrategy: INSERT
+    postSQL: ""
+    preSQL: ""
+    testsEnabled: true
+    truncateBefore: true
+  database: ""
+  deployEnabled: true
+  description: ""
+  isMultisource: false
+  locationName: TARGET
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: f409b7e7-a92d-4bc9-8689-2d2e1bfe007a
+          stepCounter: 10d8c103-5564-4c9a-b300-2ec3323e1aaa
+        config: {}
+        dataType: NUMBER(3,0)
+        description: ""
+        name: EMP_ID
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 1b9b9e90-e88f-4a35-8333-76e1ce2c2562
+                stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: bc0ccad1-2259-45b2-9257-503c5b3b059b
+          stepCounter: 10d8c103-5564-4c9a-b300-2ec3323e1aaa
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: EMP_NAME
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: a90f8f53-8d00-497c-ad23-5d08d0e81e6e
+                stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 9d716cda-1a0d-47f4-888b-e1450a1aa93c
+          stepCounter: 10d8c103-5564-4c9a-b300-2ec3323e1aaa
+        config: {}
+        dataType: NUMBER(3,0)
+        description: ""
+        name: DEPT_ID
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 19662c60-c524-4f00-8eca-a855336ac149
+                stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: b34fe598-147a-4da5-82ae-1c0b056c9583
+          stepCounter: 10d8c103-5564-4c9a-b300-2ec3323e1aaa
+        config: {}
+        dataType: NUMBER(5,0)
+        description: ""
+        name: SALARY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 0437f00e-7ea3-4712-a247-ff8286efbe56
+                stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 643cf728-f20d-4fa8-bc93-3f6a5946197a
+          stepCounter: 10d8c103-5564-4c9a-b300-2ec3323e1aaa
+        config: {}
+        dataType: NUMBER(14,2)
+        description: ""
+        name: ANNUAL_SALARY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: e4b68ef6-6036-4c5e-8bf6-aef91bfc1f05
+                stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 0fed3299-7761-4aa0-9695-758062394915
+          stepCounter: 10d8c103-5564-4c9a-b300-2ec3323e1aaa
+        config: {}
+        dataType: DATE
+        description: ""
+        name: JOIN_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: f822c23d-8190-4e7a-b09d-512b841efdc6
+                stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: f75da60c-c4a2-421a-ac4f-0aa4bc3df23b
+          stepCounter: 10d8c103-5564-4c9a-b300-2ec3323e1aaa
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: STATUS
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 4a00e84f-814e-430a-bf21-11a07a350108
+                stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: bf457190-d9f1-4ccf-b6ff-c6729f4eab11
+          stepCounter: 10d8c103-5564-4c9a-b300-2ec3323e1aaa
+        config: {}
+        dataType: BOOLEAN
+        description: ""
+        name: IS_ACTIVE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 869f321f-edbd-45d4-910f-88068cd73a0a
+                stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: f064ab61-2103-46f4-b153-95fb16562ca0
+          stepCounter: 10d8c103-5564-4c9a-b300-2ec3323e1aaa
+        config: {}
+        dataType: NUMBER
+        description: ""
+        name: EXPERIENCE_YEARS
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: bbbe86a6-cb6e-4bc3-9b70-0a381225a5d6
+                stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: f51e63e7-a572-4d14-b7b3-0e44a8747a0f
+          stepCounter: 10d8c103-5564-4c9a-b300-2ec3323e1aaa
+        config: {}
+        dataType: VARCHAR
+        description: ""
+        name: SALARY_CATEGORY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 0d7d0aa6-9266-4799-bc22-b4a249d7442b
+                stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+            transform: ""
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 9011ffc0-2eef-4507-a00a-74c9c86faee6
+          stepCounter: 10d8c103-5564-4c9a-b300-2ec3323e1aaa
+        config: {}
+        dataType: VARCHAR
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: LOCATION
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: "\"STG_DEPARTMENT\".\"LOCATION\""
+        systemColumnType: None
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: ffd62684-8161-4dac-9260-a38d822d4b41
+          stepCounter: 10d8c103-5564-4c9a-b300-2ec3323e1aaa
+        config: {}
+        dataType: VARCHAR
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: DEPT_NAME
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: COALESCE("STG_DEPARTMENT"."DEPT_NAME", 'UNASSIGNED')
+        systemColumnType: None
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 6d3269cf-210d-4d59-b522-b72130b2b9aa
+          stepCounter: 10d8c103-5564-4c9a-b300-2ec3323e1aaa
+        config: {}
+        dataType: TIMESTAMP_NTZ(9)
+        description: ""
+        name: MODIFIED_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 0183f6ac-4d26-4160-a65e-a8bcdde04fd3
+                stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: a472386f-ec3c-45ec-822c-eceec4e4a773
+          stepCounter: 10d8c103-5564-4c9a-b300-2ec3323e1aaa
+        config: {}
+        dataType: TIMESTAMP_NTZ
+        description: ""
+        name: LOAD_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 1f6f2a16-f610-413a-b78f-0b14bfdb2b30
+                stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+            transform: CURRENT_TIMESTAMP()
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases:
+          STG_DEPARTMENT: 7b0da519-3b5d-4ec7-8b6a-b7b492220caa
+          STG_EMPLOYEE: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+        customSQL:
+          customSQL: ""
+        dependencies:
+          - locationName: TARGET
+            nodeName: STG_DEPARTMENT
+          - locationName: TARGET
+            nodeName: STG_EMPLOYEE
+        join:
+          joinCondition: |-
+            FROM {{ ref('TARGET', 'STG_EMPLOYEE') }} "STG_EMPLOYEE"
+            LEFT JOIN {{ ref('TARGET', 'STG_DEPARTMENT') }} "STG_DEPARTMENT"
+              ON "STG_EMPLOYEE"."DEPT_ID" = "STG_DEPARTMENT"."DEPT_ID"
+        name: STG_EMPLOYEE_DEPARTMENT
+        noLinkRefs: []
+  name: STG_EMPLOYEE_DEPARTMENT
+  overrideSQL: false
+  schema: ""
+  sqlType: Stage
+  type: sql
+  version: 1
+type: Node

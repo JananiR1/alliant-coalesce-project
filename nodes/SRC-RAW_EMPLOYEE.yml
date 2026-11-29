@@ -1,0 +1,285 @@
+fileVersion: 1
+id: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+name: RAW_EMPLOYEE
+operation:
+  config:
+    binformat: HEX
+    bytemark: true
+    columnmismatch: false
+    compression: ""
+    dateformat: ""
+    ddlCaseInsensitive: false
+    emptyfield: true
+    encoding: UTF8
+    enforceLength: ""
+    errornumber: ""
+    escapeenclosed: \134
+    escapeval: ""
+    externalURI: Enter external URI-Ex:s3://snowflake-docs
+    extlocation: false
+    fieldDelim: ","
+    fieldEnclosed: \042
+    fileFormatLoc: ""
+    fileFormatName: ""
+    fileFormatType: File Format Values
+    fileNames: EMPLOYEE.csv
+    filePattern: ""
+    fileType: CSV
+    forceLoad: "TRUE"
+    inferschema: false
+    intextstage: true
+    loadUncertainFiles: ""
+    mulline: true
+    nullchar: ('\N')
+    onError: ""
+    parsehdr: true
+    parsehdr1: true
+    purgeBehavior: ""
+    recDelim: |+
+
+    replaceinvalidcharacters: true
+    returnFailedOnly: ""
+    sizeLimit: ""
+    skipBlankLines: false
+    skipHeader: "1"
+    stageName: STG_CSV_FILES
+    stageStorageLocationName: SRC
+    storageintegration: ""
+    stripouterarray: true
+    subfolder: ""
+    timeformat: ""
+    timestampformat: ""
+    trimSpace: false
+    truncateBefore: true
+    truncateColumns: ""
+    usevectscan: false
+  database: ""
+  deployEnabled: true
+  description: ""
+  isMultisource: false
+  locationName: SRC
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 364ab2b5-489d-444f-b34b-9e06abc4b343
+          stepCounter: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+        config: {}
+        dataType: NUMBER(3,0)
+        description: ""
+        name: EMP_ID
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 42c4c8de-dfe2-41d7-b45c-c7ebd7bb14ef
+                stepCounter: 4bdc6e44-057a-4fdb-ba53-b43d7951abb2
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 5ffefe0f-689a-4aa1-8f2d-0f4a772a3ac9
+          stepCounter: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: EMP_NAME
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 0efa1ff8-c4e8-489e-bbd9-e10b780fc87a
+                stepCounter: 4bdc6e44-057a-4fdb-ba53-b43d7951abb2
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: bfd7d2fe-c0b1-42d0-b6b1-baf68a3f0956
+          stepCounter: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+        config: {}
+        dataType: NUMBER(3,0)
+        description: ""
+        name: DEPT_ID
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 91d82bd8-ed47-40f1-89ad-71ba8afaa221
+                stepCounter: 4bdc6e44-057a-4fdb-ba53-b43d7951abb2
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: dd9ba9de-334f-43bd-93ff-f9c256e78c53
+          stepCounter: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+        config: {}
+        dataType: NUMBER(5,0)
+        description: ""
+        name: SALARY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 96cbb7fd-5a46-4825-9291-92a8250526bd
+                stepCounter: 4bdc6e44-057a-4fdb-ba53-b43d7951abb2
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: a371778d-8375-4e78-88bc-5f139772f15e
+          stepCounter: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+        config: {}
+        dataType: DATE
+        description: ""
+        name: JOIN_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 4a5d803b-7c39-4f9a-b226-d9bd911af2a9
+                stepCounter: 4bdc6e44-057a-4fdb-ba53-b43d7951abb2
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 7b3c79f7-76ae-46ef-ae3e-3549bb56907c
+          stepCounter: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: STATUS
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: fecb4f2a-f1c7-4727-872b-fe2e7aaac740
+                stepCounter: 4bdc6e44-057a-4fdb-ba53-b43d7951abb2
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: c793100c-40e5-4458-b42e-58388652ea01
+          stepCounter: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+        config: {}
+        dataType: TIMESTAMP_NTZ(9)
+        description: ""
+        name: MODIFIED_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: a9091c3d-cd73-4f56-96fb-b5e101b03261
+                stepCounter: 4bdc6e44-057a-4fdb-ba53-b43d7951abb2
+            transform: ""
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 945e6e8c-25ab-4dfc-80db-f2ce7b147889
+          stepCounter: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+        config: {}
+        dataType: VARIANT
+        defaultValue: ""
+        description: ""
+        name: SRC
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: $1
+        sysJSON: true
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 8df213ab-9e71-432e-8f0e-0efb63ac447d
+          stepCounter: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+        config: {}
+        dataType: TIMESTAMP_NTZ
+        defaultValue: ""
+        description: ""
+        name: LOAD_TIMESTAMP
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: current_timestamp()::timestamp_ntz
+        sysLdTs: true
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: d196c9dc-39e3-44a6-b0b1-4a24fe49be2d
+          stepCounter: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+        config: {}
+        dataType: STRING
+        defaultValue: ""
+        description: ""
+        name: FILENAME
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: METADATA$FILENAME
+        sysFlNm: true
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: ea254328-4c9d-4c82-acbd-524299f58890
+          stepCounter: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+        config: {}
+        dataType: NUMBER
+        defaultValue: ""
+        description: ""
+        name: FILE_ROW_NUMBER
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: METADATA$FILE_ROW_NUMBER
+        sysFlRwNm: true
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 16c0ba16-4d4e-4fe1-bd69-feda12573d66
+          stepCounter: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+        config: {}
+        dataType: TIMESTAMP_NTZ
+        defaultValue: ""
+        description: ""
+        name: FILE_LAST_MODIFIED
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: METADATA$FILE_LAST_MODIFIED
+        sysFlLtMd: true
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 3bbc616b-e94a-4147-b967-4bd01aad6bd0
+          stepCounter: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+        config: {}
+        dataType: TIMESTAMP_NTZ
+        defaultValue: ""
+        description: ""
+        name: SCAN_TIME
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: METADATA$START_SCAN_TIME
+        sysFlScTm: true
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases:
+          INFER_EMPLOYEE: 4bdc6e44-057a-4fdb-ba53-b43d7951abb2
+        customSQL:
+          customSQL: ""
+        dependencies:
+          - locationName: SRC
+            nodeName: INFER_EMPLOYEE
+        join:
+          joinCondition: FROM {{ ref('SRC', 'INFER_EMPLOYEE') }} "INFER_EMPLOYEE"
+        name: RAW_EMPLOYEE
+        noLinkRefs: []
+  name: RAW_EMPLOYEE
+  overrideSQL: false
+  schema: ""
+  sqlType: Snowflake-packages2:::324
+  type: sql
+  version: 1
+type: Node

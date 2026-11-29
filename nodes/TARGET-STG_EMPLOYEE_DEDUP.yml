@@ -1,0 +1,161 @@
+fileVersion: 1
+id: 41691500-c1e2-468e-a0d6-6f4bb961eb67
+name: STG_EMPLOYEE_DEDUP
+operation:
+  config:
+    insertStrategy: INSERT
+    postSQL: ""
+    preSQL: ""
+    testsEnabled: true
+    truncateBefore: true
+  database: ""
+  deployEnabled: true
+  description: ""
+  isMultisource: false
+  locationName: TARGET
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: c17bfde0-bb61-4dfd-9efd-8159fb902f8e
+          stepCounter: 41691500-c1e2-468e-a0d6-6f4bb961eb67
+        config: {}
+        dataType: NUMBER(3,0)
+        description: ""
+        name: EMP_ID
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: fadf22c4-4d5b-4181-b886-de100dd80d29
+                stepCounter: f5aa74f5-42e4-4226-b51a-5703641f95aa
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 24021834-d58b-4477-8b7a-7eef6c658e05
+          stepCounter: 41691500-c1e2-468e-a0d6-6f4bb961eb67
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: EMP_NAME
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 7332f31d-4435-42e1-bf32-3757350cb640
+                stepCounter: f5aa74f5-42e4-4226-b51a-5703641f95aa
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 7a1078ce-1e96-4d2e-9726-3f08fe8118d2
+          stepCounter: 41691500-c1e2-468e-a0d6-6f4bb961eb67
+        config: {}
+        dataType: NUMBER(3,0)
+        description: ""
+        name: DEPT_ID
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 2ea19da8-0437-41ee-acdd-6294649f140c
+                stepCounter: f5aa74f5-42e4-4226-b51a-5703641f95aa
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 09f90f1d-026d-448a-ae00-39e3426660fe
+          stepCounter: 41691500-c1e2-468e-a0d6-6f4bb961eb67
+        config: {}
+        dataType: NUMBER(5,0)
+        description: ""
+        name: SALARY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 1fdddf51-fe24-4379-be77-c8ae1a8e3bff
+                stepCounter: f5aa74f5-42e4-4226-b51a-5703641f95aa
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: a7890ad0-ad56-413a-955f-c3f494f3e248
+          stepCounter: 41691500-c1e2-468e-a0d6-6f4bb961eb67
+        config: {}
+        dataType: DATE
+        description: ""
+        name: JOIN_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: ed579863-f197-4550-ba4a-50c1c0509513
+                stepCounter: f5aa74f5-42e4-4226-b51a-5703641f95aa
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 07a5c2bc-4d00-440f-a6b8-8eee87e70515
+          stepCounter: 41691500-c1e2-468e-a0d6-6f4bb961eb67
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: STATUS
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 150475c3-864f-471a-9e8d-283f479c4b47
+                stepCounter: f5aa74f5-42e4-4226-b51a-5703641f95aa
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: e3b9d90b-284c-4bce-9b78-b2fe7595bf3c
+          stepCounter: 41691500-c1e2-468e-a0d6-6f4bb961eb67
+        config: {}
+        dataType: TIMESTAMP_NTZ(9)
+        description: ""
+        name: MODIFIED_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 58ea5b8a-3253-4146-8cac-3b7c6792a1ee
+                stepCounter: f5aa74f5-42e4-4226-b51a-5703641f95aa
+            transform: ""
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 03dad080-f032-4e66-b175-b23b35e568a7
+          stepCounter: 41691500-c1e2-468e-a0d6-6f4bb961eb67
+        config: {}
+        dataType: TIMESTAMP_NTZ
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: LOAD_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: CURRENT_TIMESTAMP()
+        systemColumnType: None
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases:
+          RAW_EMPLOYEE_DUPLICATES: f5aa74f5-42e4-4226-b51a-5703641f95aa
+        customSQL:
+          customSQL: ""
+        dependencies:
+          - locationName: SRC
+            nodeName: RAW_EMPLOYEE_DUPLICATES
+        join:
+          joinCondition: |-
+            FROM {{ ref('SRC', 'RAW_EMPLOYEE_DUPLICATES') }} "RAW_EMPLOYEE_DUPLICATES"
+            QUALIFY ROW_NUMBER() OVER (PARTITION BY "RAW_EMPLOYEE_DUPLICATES"."EMP_ID"
+                                       ORDER BY "RAW_EMPLOYEE_DUPLICATES"."MODIFIED_DATE" DESC) = 1
+        name: STG_EMPLOYEE_DEDUP
+        noLinkRefs: []
+  name: STG_EMPLOYEE_DEDUP
+  overrideSQL: false
+  schema: ""
+  sqlType: Stage
+  type: sql
+  version: 1
+type: Node

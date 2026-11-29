@@ -1,0 +1,223 @@
+fileVersion: 1
+id: 290dd8c4-1c41-42bb-85f0-5d958bc5999e
+name: STG_EMPLOYEE_BONUS_SUMMARY
+operation:
+  config:
+    insertStrategy: INSERT
+    postSQL: ""
+    preSQL: ""
+    testsEnabled: true
+    truncateBefore: true
+  database: ""
+  deployEnabled: true
+  description: ""
+  isMultisource: false
+  locationName: TARGET
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 97342369-c3c5-4d9b-a0d3-f3f69cba4982
+          stepCounter: 290dd8c4-1c41-42bb-85f0-5d958bc5999e
+        config: {}
+        dataType: NUMBER(3,0)
+        description: ""
+        name: EMP_ID
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 1b9b9e90-e88f-4a35-8333-76e1ce2c2562
+                stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: bfb5dbc8-9766-45fa-b50f-5fdba2e91ed0
+          stepCounter: 290dd8c4-1c41-42bb-85f0-5d958bc5999e
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: EMP_NAME
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: a90f8f53-8d00-497c-ad23-5d08d0e81e6e
+                stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: cf1dfc3e-39f9-4271-b281-8ad5947eebd5
+          stepCounter: 290dd8c4-1c41-42bb-85f0-5d958bc5999e
+        config: {}
+        dataType: NUMBER(5,0)
+        description: ""
+        name: SALARY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 0437f00e-7ea3-4712-a247-ff8286efbe56
+                stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 0a1f8ffa-501d-4f64-8e4c-4df60cb41d10
+          stepCounter: 290dd8c4-1c41-42bb-85f0-5d958bc5999e
+        config: {}
+        dataType: NUMBER(14,2)
+        description: ""
+        name: ANNUAL_SALARY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: e4b68ef6-6036-4c5e-8bf6-aef91bfc1f05
+                stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+            transform: ""
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: f0e5d4c0-cf88-463f-92c2-d7daa6728649
+          stepCounter: 290dd8c4-1c41-42bb-85f0-5d958bc5999e
+        config: {}
+        dataType: "\tNUMBER(14,2)"
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: TOTAL_BONUS
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: COALESCE("B"."TOTAL_BONUS", 0)
+        systemColumnType: None
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: d4c5ee08-88f6-4a20-93a1-e153a3d62b1f
+          stepCounter: 290dd8c4-1c41-42bb-85f0-5d958bc5999e
+        config: {}
+        dataType: NUMBER
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: BONUS_COUNT
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: COALESCE("B"."BONUS_COUNT", 0)
+        systemColumnType: None
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 96a2d378-4025-4641-a99f-ea749b8b8c11
+          stepCounter: 290dd8c4-1c41-42bb-85f0-5d958bc5999e
+        config: {}
+        dataType: "\tNUMBER(14,2)"
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: MAX_BONUS
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: "\"B\".\"MAX_BONUS\""
+        systemColumnType: None
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 280dc24f-1fd1-4cb4-a4df-4811071dac75
+          stepCounter: 290dd8c4-1c41-42bb-85f0-5d958bc5999e
+        config: {}
+        dataType: DATE
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: LAST_BONUS_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: "\"B\".\"LAST_BONUS_DATE\""
+        systemColumnType: None
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 12ba504c-d025-437b-98cf-b0ec4bfdef33
+          stepCounter: 290dd8c4-1c41-42bb-85f0-5d958bc5999e
+        config: {}
+        dataType: "\tNUMBER(14,2)"
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: TOTAL_COMPENSATION
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: "\"STG_EMPLOYEE\".\"ANNUAL_SALARY\" + COALESCE(\"B\".\"TOTAL_BONUS\", 0)"
+        systemColumnType: None
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 8591c802-62bb-4808-a2d8-9d194f44effe
+          stepCounter: 290dd8c4-1c41-42bb-85f0-5d958bc5999e
+        config: {}
+        dataType: TIMESTAMP_NTZ
+        description: ""
+        name: LOAD_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 1f6f2a16-f610-413a-b78f-0b14bfdb2b30
+                stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+            transform: CURRENT_TIMESTAMP()
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases:
+          STG_EMPLOYEE: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+        customSQL:
+          customSQL: ""
+        dependencies:
+          - locationName: SRC
+            nodeName: RAW_EMPLOYEE_BONUS
+          - locationName: TARGET
+            nodeName: STG_EMPLOYEE
+        join:
+          joinCondition: |-
+            FROM {{ ref('TARGET', 'STG_EMPLOYEE') }} "STG_EMPLOYEE"
+            LEFT JOIN (
+              SELECT "EMP_ID",
+                     SUM("BONUS_AMOUNT") AS "TOTAL_BONUS",
+                     COUNT(*)            AS "BONUS_COUNT",
+                     MAX("BONUS_AMOUNT") AS "MAX_BONUS",
+                     MAX("BONUS_DATE")   AS "LAST_BONUS_DATE"
+              FROM {{ ref('SRC', 'RAW_EMPLOYEE_BONUS') }}
+              GROUP BY "EMP_ID"
+            ) "B"
+              ON "STG_EMPLOYEE"."EMP_ID" = "B"."EMP_ID"
+        name: STG_EMPLOYEE_BONUS_SUMMARY
+        noLinkRefs: []
+  name: STG_EMPLOYEE_BONUS_SUMMARY
+  overrideSQL: false
+  schema: ""
+  sqlType: Stage
+  type: sql
+  version: 1
+type: Node

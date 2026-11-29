@@ -1,0 +1,136 @@
+fileVersion: 1
+id: 719fb708-03dd-477e-8b6e-400d5adbc49e
+name: INFER_DEPARTMENT
+operation:
+  config:
+    binformat: HEX
+    bytemark: true
+    columnmismatch: false
+    compression: ""
+    emptyfield: true
+    encoding: UTF8
+    escapeenclosed: \134
+    escapeval: ""
+    fieldDelim: ","
+    fieldEnclosed: "\""
+    fileFormatLoc: ""
+    fileFormatName: ""
+    fileFormatType: File Format Values
+    fileNames: DEPARTMENT.csv
+    fileType: CSV
+    mulline: true
+    parsehdr: true
+    parsehdr1: true
+    recDelim: |+
+
+    redeploymentBehavior: Create or Replace
+    replaceinvalidcharacters: true
+    stageName: STG_CSV_FILES
+    stageStorageLocationName: SRC
+    stripouterarray: true
+    subfolder: ""
+    trimSpace: false
+    usevectscan: false
+  database: ""
+  deployEnabled: true
+  description: ""
+  isMultisource: false
+  locationName: SRC
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: f77170c8-eb50-4dbd-906f-c7a77495a2e2
+          stepCounter: 719fb708-03dd-477e-8b6e-400d5adbc49e
+        config: {}
+        dataType: NUMBER(3,0)
+        defaultValue: ""
+        description: ""
+        name: DEPT_ID
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: a42da01a-fad1-44fa-bb86-5f0ec692ef88
+          stepCounter: 719fb708-03dd-477e-8b6e-400d5adbc49e
+        config: {}
+        dataType: TIMESTAMP_NTZ(9)
+        defaultValue: ""
+        description: ""
+        name: MODIFIED_DATE
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: c079fcf8-c07f-4c96-8fad-eb41fa72f325
+          stepCounter: 719fb708-03dd-477e-8b6e-400d5adbc49e
+        config: {}
+        dataType: VARCHAR(16777216)
+        defaultValue: ""
+        description: ""
+        name: DEPT_NAME
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: e11fde4d-e0f9-4acc-806e-4eb0740e4d9d
+          stepCounter: 719fb708-03dd-477e-8b6e-400d5adbc49e
+        config: {}
+        dataType: VARCHAR(16777216)
+        defaultValue: ""
+        description: ""
+        name: LOCATION
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases: {}
+        customSQL:
+          customSQL: ""
+        dependencies: []
+        join:
+          joinCondition: ""
+        name: INFER_DEPARTMENT
+        noLinkRefs: []
+  name: INFER_DEPARTMENT
+  overrideSQL: false
+  schema: ""
+  sqlType: Snowflake-packages2:::299
+  type: sql
+  version: 1
+type: Node

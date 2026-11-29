@@ -1,0 +1,243 @@
+fileVersion: 1
+id: d44b3232-6d72-468c-b017-4625279c5820
+name: RAW_DEPARTMENT
+operation:
+  config:
+    binformat: HEX
+    bytemark: true
+    columnmismatch: false
+    compression: ""
+    dateformat: ""
+    ddlCaseInsensitive: false
+    emptyfield: true
+    encoding: UTF8
+    enforceLength: ""
+    errornumber: ""
+    escapeenclosed: \134
+    escapeval: ""
+    externalURI: Enter external URI-Ex:s3://snowflake-docs
+    extlocation: false
+    fieldDelim: ","
+    fieldEnclosed: \042
+    fileFormatLoc: ""
+    fileFormatName: ""
+    fileFormatType: File Format Values
+    fileNames: DEPARTMENT.csv
+    filePattern: ""
+    fileType: CSV
+    forceLoad: "TRUE"
+    inferschema: false
+    intextstage: true
+    loadUncertainFiles: ""
+    mulline: true
+    nullchar: ('\N')
+    onError: ""
+    parsehdr: true
+    parsehdr1: true
+    purgeBehavior: ""
+    recDelim: |+
+
+    replaceinvalidcharacters: true
+    returnFailedOnly: ""
+    sizeLimit: ""
+    skipBlankLines: false
+    skipHeader: "1"
+    stageName: STG_CSV_FILES
+    stageStorageLocationName: SRC
+    storageintegration: ""
+    stripouterarray: true
+    subfolder: ""
+    timeformat: ""
+    timestampformat: ""
+    trimSpace: false
+    truncateBefore: true
+    truncateColumns: ""
+    usevectscan: false
+  database: ""
+  deployEnabled: true
+  description: ""
+  isMultisource: false
+  locationName: SRC
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 61fe1c9c-10fe-4372-b609-b6c98c84b9b5
+          stepCounter: d44b3232-6d72-468c-b017-4625279c5820
+        config: {}
+        dataType: NUMBER(3,0)
+        description: ""
+        name: DEPT_ID
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: f77170c8-eb50-4dbd-906f-c7a77495a2e2
+                stepCounter: 719fb708-03dd-477e-8b6e-400d5adbc49e
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 5a2c127e-4d13-46e0-adaf-021b15e85eca
+          stepCounter: d44b3232-6d72-468c-b017-4625279c5820
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: DEPT_NAME
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: c079fcf8-c07f-4c96-8fad-eb41fa72f325
+                stepCounter: 719fb708-03dd-477e-8b6e-400d5adbc49e
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 7a6611ad-4d98-4ce4-82a0-878766a6ed41
+          stepCounter: d44b3232-6d72-468c-b017-4625279c5820
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: LOCATION
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: e11fde4d-e0f9-4acc-806e-4eb0740e4d9d
+                stepCounter: 719fb708-03dd-477e-8b6e-400d5adbc49e
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 891486b2-4759-409c-a850-dc17946062a1
+          stepCounter: d44b3232-6d72-468c-b017-4625279c5820
+        config: {}
+        dataType: TIMESTAMP_NTZ(9)
+        description: ""
+        name: MODIFIED_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: a42da01a-fad1-44fa-bb86-5f0ec692ef88
+                stepCounter: 719fb708-03dd-477e-8b6e-400d5adbc49e
+            transform: ""
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: adab5f16-c9a0-45d8-a838-14a8854e2695
+          stepCounter: d44b3232-6d72-468c-b017-4625279c5820
+        config: {}
+        dataType: VARIANT
+        defaultValue: ""
+        description: ""
+        name: SRC
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: $1
+        sysJSON: true
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: c5e2671b-13ca-4b35-bab2-a3023aa66577
+          stepCounter: d44b3232-6d72-468c-b017-4625279c5820
+        config: {}
+        dataType: TIMESTAMP_NTZ
+        defaultValue: ""
+        description: ""
+        name: LOAD_TIMESTAMP
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: current_timestamp()::timestamp_ntz
+        sysLdTs: true
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 21362967-d3cb-43d3-97a3-fba15b68de1f
+          stepCounter: d44b3232-6d72-468c-b017-4625279c5820
+        config: {}
+        dataType: STRING
+        defaultValue: ""
+        description: ""
+        name: FILENAME
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: METADATA$FILENAME
+        sysFlNm: true
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 2013c444-bf60-4651-9344-67fb4dee80e4
+          stepCounter: d44b3232-6d72-468c-b017-4625279c5820
+        config: {}
+        dataType: NUMBER
+        defaultValue: ""
+        description: ""
+        name: FILE_ROW_NUMBER
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: METADATA$FILE_ROW_NUMBER
+        sysFlRwNm: true
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 59390701-b2ee-46e6-bb83-f2ca44a9e60d
+          stepCounter: d44b3232-6d72-468c-b017-4625279c5820
+        config: {}
+        dataType: TIMESTAMP_NTZ
+        defaultValue: ""
+        description: ""
+        name: FILE_LAST_MODIFIED
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: METADATA$FILE_LAST_MODIFIED
+        sysFlLtMd: true
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 15f7f2a6-c8ee-4308-a232-defcd1410fde
+          stepCounter: d44b3232-6d72-468c-b017-4625279c5820
+        config: {}
+        dataType: TIMESTAMP_NTZ
+        defaultValue: ""
+        description: ""
+        name: SCAN_TIME
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: METADATA$START_SCAN_TIME
+        sysFlScTm: true
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases:
+          INFER_DEPARTMENT: 719fb708-03dd-477e-8b6e-400d5adbc49e
+        customSQL:
+          customSQL: ""
+        dependencies:
+          - locationName: SRC
+            nodeName: INFER_DEPARTMENT
+        join:
+          joinCondition: FROM {{ ref('SRC', 'INFER_DEPARTMENT') }} "INFER_DEPARTMENT"
+        name: RAW_DEPARTMENT
+        noLinkRefs: []
+  name: RAW_DEPARTMENT
+  overrideSQL: false
+  schema: ""
+  sqlType: Snowflake-packages2:::324
+  type: sql
+  version: 1
+type: Node

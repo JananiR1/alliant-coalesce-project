@@ -1,0 +1,238 @@
+fileVersion: 1
+id: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+name: STG_EMPLOYEE
+operation:
+  config:
+    insertStrategy: INSERT
+    postSQL: ""
+    preSQL: ""
+    testsEnabled: true
+    truncateBefore: true
+  database: ""
+  deployEnabled: true
+  description: ""
+  isMultisource: false
+  locationName: TARGET
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 1b9b9e90-e88f-4a35-8333-76e1ce2c2562
+          stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+        config: {}
+        dataType: NUMBER(3,0)
+        description: ""
+        name: EMP_ID
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 364ab2b5-489d-444f-b34b-9e06abc4b343
+                stepCounter: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 19662c60-c524-4f00-8eca-a855336ac149
+          stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+        config: {}
+        dataType: NUMBER(3,0)
+        description: ""
+        name: DEPT_ID
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: bfd7d2fe-c0b1-42d0-b6b1-baf68a3f0956
+                stepCounter: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: a90f8f53-8d00-497c-ad23-5d08d0e81e6e
+          stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: EMP_NAME
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 5ffefe0f-689a-4aa1-8f2d-0f4a772a3ac9
+                stepCounter: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+            transform: COALESCE(NULLIF(UPPER(TRIM("EMP_NAME")), ''), 'UNKNOWN')
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 0437f00e-7ea3-4712-a247-ff8286efbe56
+          stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+        config: {}
+        dataType: NUMBER(5,0)
+        description: ""
+        name: SALARY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: dd9ba9de-334f-43bd-93ff-f9c256e78c53
+                stepCounter: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+            transform: COALESCE("SALARY", 0)
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: e4b68ef6-6036-4c5e-8bf6-aef91bfc1f05
+          stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+        config: {}
+        dataType: NUMBER(14,2)
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: ANNUAL_SALARY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: COALESCE("SALARY", 0) * 12
+        systemColumnType: None
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: f822c23d-8190-4e7a-b09d-512b841efdc6
+          stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+        config: {}
+        dataType: DATE
+        description: ""
+        name: JOIN_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: a371778d-8375-4e78-88bc-5f139772f15e
+                stepCounter: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+            transform: TO_DATE("JOIN_DATE")
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 4a00e84f-814e-430a-bf21-11a07a350108
+          stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: STATUS
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 7b3c79f7-76ae-46ef-ae3e-3549bb56907c
+                stepCounter: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+            transform: UPPER(TRIM("STATUS"))
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 869f321f-edbd-45d4-910f-88068cd73a0a
+          stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+        config: {}
+        dataType: BOOLEAN
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: IS_ACTIVE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: UPPER(TRIM("STATUS")) = 'ACTIVE'
+        systemColumnType: None
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: bbbe86a6-cb6e-4bc3-9b70-0a381225a5d6
+          stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+        config: {}
+        dataType: NUMBER
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: EXPERIENCE_YEARS
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: DATEDIFF('year', TO_DATE("JOIN_DATE"), CURRENT_DATE()) - IFF(DATEADD('year', DATEDIFF('year', TO_DATE("JOIN_DATE"), CURRENT_DATE()), TO_DATE("JOIN_DATE")) > CURRENT_DATE(), 1, 0)
+        systemColumnType: None
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 0d7d0aa6-9266-4799-bc22-b4a249d7442b
+          stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+        config: {}
+        dataType: VARCHAR
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: SALARY_CATEGORY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: CASE WHEN COALESCE("SALARY",0) < 40000 THEN 'LOW' WHEN COALESCE("SALARY",0) < 60000 THEN 'MEDIUM' ELSE 'HIGH' END
+        systemColumnType: None
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 0183f6ac-4d26-4160-a65e-a8bcdde04fd3
+          stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+        config: {}
+        dataType: TIMESTAMP_NTZ(9)
+        description: ""
+        name: MODIFIED_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: c793100c-40e5-4458-b42e-58388652ea01
+                stepCounter: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+            transform: ""
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 1f6f2a16-f610-413a-b78f-0b14bfdb2b30
+          stepCounter: 71071d71-6c28-48ca-8a83-6b588b92f3fd
+        config: {}
+        dataType: TIMESTAMP_NTZ
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: LOAD_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: "\tCURRENT_TIMESTAMP()"
+        systemColumnType: None
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases:
+          RAW_EMPLOYEE: 549215c7-8034-45fa-9bb3-cf9094e5a1f9
+        customSQL:
+          customSQL: ""
+        dependencies:
+          - locationName: SRC
+            nodeName: RAW_EMPLOYEE
+        join:
+          joinCondition: FROM {{ ref('SRC', 'RAW_EMPLOYEE') }} "RAW_EMPLOYEE"
+        name: STG_EMPLOYEE
+        noLinkRefs: []
+  name: STG_EMPLOYEE
+  overrideSQL: false
+  schema: ""
+  sqlType: Stage
+  type: sql
+  version: 1
+type: Node

@@ -1,0 +1,136 @@
+fileVersion: 1
+id: eaa09075-58b9-4c97-81ff-b2b5b2e6808d
+name: INFER_EMPLOYEE_BONUS
+operation:
+  config:
+    binformat: HEX
+    bytemark: true
+    columnmismatch: false
+    compression: ""
+    emptyfield: true
+    encoding: UTF8
+    escapeenclosed: \134
+    escapeval: ""
+    fieldDelim: ","
+    fieldEnclosed: "\""
+    fileFormatLoc: ""
+    fileFormatName: ""
+    fileFormatType: File Format Values
+    fileNames: EMPLOYEE_BONUS.csv
+    fileType: CSV
+    mulline: true
+    parsehdr: true
+    parsehdr1: true
+    recDelim: |+
+
+    redeploymentBehavior: Create or Replace
+    replaceinvalidcharacters: true
+    stageName: STG_CSV_FILES
+    stageStorageLocationName: SRC
+    stripouterarray: true
+    subfolder: ""
+    trimSpace: false
+    usevectscan: false
+  database: ""
+  deployEnabled: true
+  description: ""
+  isMultisource: false
+  locationName: SRC
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 8238aa2c-e8ae-4bfa-8d80-8d455256fc29
+          stepCounter: eaa09075-58b9-4c97-81ff-b2b5b2e6808d
+        config: {}
+        dataType: NUMBER(3,0)
+        defaultValue: ""
+        description: ""
+        name: EMP_ID
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: de1a5af4-f3b9-4f52-b5ae-83faf59980d8
+          stepCounter: eaa09075-58b9-4c97-81ff-b2b5b2e6808d
+        config: {}
+        dataType: NUMBER(3,0)
+        defaultValue: ""
+        description: ""
+        name: BONUS_ID
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: bf6fdab3-da31-4ee3-9322-4520c9a01586
+          stepCounter: eaa09075-58b9-4c97-81ff-b2b5b2e6808d
+        config: {}
+        dataType: NUMBER(4,0)
+        defaultValue: ""
+        description: ""
+        name: BONUS_AMOUNT
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 03bbef93-2697-4024-9c52-b2fdeb750681
+          stepCounter: eaa09075-58b9-4c97-81ff-b2b5b2e6808d
+        config: {}
+        dataType: DATE
+        defaultValue: ""
+        description: ""
+        name: BONUS_DATE
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases: {}
+        customSQL:
+          customSQL: ""
+        dependencies: []
+        join:
+          joinCondition: ""
+        name: INFER_EMPLOYEE_BONUS
+        noLinkRefs: []
+  name: INFER_EMPLOYEE_BONUS
+  overrideSQL: false
+  schema: ""
+  sqlType: Snowflake-packages2:::299
+  type: sql
+  version: 1
+type: Node

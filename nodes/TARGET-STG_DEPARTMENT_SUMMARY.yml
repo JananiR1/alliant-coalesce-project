@@ -1,0 +1,260 @@
+fileVersion: 1
+id: 00e5a785-87e4-4e40-b3af-9c2da4e713d8
+name: STG_DEPARTMENT_SUMMARY
+operation:
+  config:
+    insertStrategy: INSERT
+    postSQL: ""
+    preSQL: ""
+    testsEnabled: true
+    truncateBefore: true
+  database: ""
+  deployEnabled: true
+  description: ""
+  isMultisource: false
+  locationName: TARGET
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 0823ce3c-88d8-4ec6-8c46-51c499523abf
+          stepCounter: 00e5a785-87e4-4e40-b3af-9c2da4e713d8
+        config: {}
+        dataType: NUMBER
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: DEPT_ID
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: "\"STG_EMPLOYEE_DEPARTMENT\".\"DEPT_ID\""
+        systemColumnType: None
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: f022d2bb-7a49-4604-bc50-3cd728ec4fe9
+          stepCounter: 00e5a785-87e4-4e40-b3af-9c2da4e713d8
+        config: {}
+        dataType: VARCHAR
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: DEPT_NAME
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: "\"STG_EMPLOYEE_DEPARTMENT\".\"DEPT_NAME\""
+        systemColumnType: None
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 3088ba14-ce48-4713-92f8-b1284266da6c
+          stepCounter: 00e5a785-87e4-4e40-b3af-9c2da4e713d8
+        config: {}
+        dataType: NUMBER
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: TOTAL_EMPLOYEES
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: COUNT(*)
+        systemColumnType: None
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 0b0d506a-58bc-4fcf-b210-7f00f4208032
+          stepCounter: 00e5a785-87e4-4e40-b3af-9c2da4e713d8
+        config: {}
+        dataType: NUMBER
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: ACTIVE_EMPLOYEES
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: COUNT_IF("STG_EMPLOYEE_DEPARTMENT"."IS_ACTIVE")
+        systemColumnType: None
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 6f3693fa-10ec-464c-aa1c-34e069017077
+          stepCounter: 00e5a785-87e4-4e40-b3af-9c2da4e713d8
+        config: {}
+        dataType: NUMBER
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: INACTIVE_EMPLOYEES
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: COUNT_IF(NOT "STG_EMPLOYEE_DEPARTMENT"."IS_ACTIVE")
+        systemColumnType: None
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 71ff44ac-19fb-46d3-baaf-f6ccf81cd11c
+          stepCounter: 00e5a785-87e4-4e40-b3af-9c2da4e713d8
+        config: {}
+        dataType: "\tNUMBER(14,2)"
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: TOTAL_SALARY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: SUM("STG_EMPLOYEE_DEPARTMENT"."SALARY")
+        systemColumnType: None
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 6edd0561-1922-442c-ba01-f52e0e6fb1cf
+          stepCounter: 00e5a785-87e4-4e40-b3af-9c2da4e713d8
+        config: {}
+        dataType: "\tNUMBER(14,2)"
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: AVG_SALARY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: AVG("STG_EMPLOYEE_DEPARTMENT"."SALARY")
+        systemColumnType: None
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: d04deed5-ecdd-4e71-ab12-9f5940457b38
+          stepCounter: 00e5a785-87e4-4e40-b3af-9c2da4e713d8
+        config: {}
+        dataType: "\tNUMBER(14,2)"
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: MAX_SALARY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: MAX("STG_EMPLOYEE_DEPARTMENT"."SALARY")
+        systemColumnType: None
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 3e58f0f2-7620-47cb-ae7b-9dfc58cf554b
+          stepCounter: 00e5a785-87e4-4e40-b3af-9c2da4e713d8
+        config: {}
+        dataType: "\tNUMBER(14,2)"
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: MIN_SALARY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: MIN("STG_EMPLOYEE_DEPARTMENT"."SALARY")
+        systemColumnType: None
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 307892e0-9cc8-4092-9d50-3e3eaf4132fb
+          stepCounter: 00e5a785-87e4-4e40-b3af-9c2da4e713d8
+        config: {}
+        dataType: NUMBER(16,2)
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: TOTAL_ANNUAL_SALARY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: SUM("STG_EMPLOYEE_DEPARTMENT"."ANNUAL_SALARY")
+        systemColumnType: None
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 5d8e9069-8404-4b45-a0e2-7535dcc12e09
+          stepCounter: 00e5a785-87e4-4e40-b3af-9c2da4e713d8
+        config: {}
+        dataType: TIMESTAMP_NTZ
+        defaultValue: ""
+        description: ""
+        keyColumnType: None
+        name: LOAD_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: "0"
+                stepCounter: "0"
+            transform: CURRENT_TIMESTAMP()
+        systemColumnType: None
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases:
+          STG_EMPLOYEE_DEPARTMENT: 10d8c103-5564-4c9a-b300-2ec3323e1aaa
+        customSQL:
+          customSQL: ""
+        dependencies:
+          - locationName: TARGET
+            nodeName: STG_EMPLOYEE_DEPARTMENT
+        join:
+          joinCondition: |-
+            FROM {{ ref('TARGET', 'STG_EMPLOYEE_DEPARTMENT') }} "STG_EMPLOYEE_DEPARTMENT"
+            GROUP BY "STG_EMPLOYEE_DEPARTMENT"."DEPT_ID", "STG_EMPLOYEE_DEPARTMENT"."DEPT_NAME"
+        name: STG_DEPARTMENT_SUMMARY
+        noLinkRefs: []
+  name: STG_DEPARTMENT_SUMMARY
+  overrideSQL: false
+  schema: ""
+  sqlType: Stage
+  type: sql
+  version: 1
+type: Node

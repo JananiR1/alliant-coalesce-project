@@ -1,0 +1,193 @@
+fileVersion: 1
+id: 4bdc6e44-057a-4fdb-ba53-b43d7951abb2
+name: INFER_EMPLOYEE
+operation:
+  config:
+    binformat: HEX
+    bytemark: true
+    columnmismatch: false
+    compression: ""
+    emptyfield: true
+    encoding: UTF8
+    escapeenclosed: \134
+    escapeval: ""
+    fieldDelim: ","
+    fieldEnclosed: "\""
+    fileFormatLoc: ""
+    fileFormatName: ""
+    fileFormatType: File Format Values
+    fileNames: EMPLOYEE.csv
+    fileType: CSV
+    mulline: true
+    parsehdr: true
+    parsehdr1: true
+    recDelim: |+
+
+    redeploymentBehavior: Create or Replace
+    replaceinvalidcharacters: true
+    stageName: STG_CSV_FILES
+    stageStorageLocationName: SRC
+    stripouterarray: true
+    subfolder: ""
+    trimSpace: false
+    usevectscan: false
+  database: ""
+  deployEnabled: true
+  description: ""
+  isMultisource: false
+  locationName: SRC
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 42c4c8de-dfe2-41d7-b45c-c7ebd7bb14ef
+          stepCounter: 4bdc6e44-057a-4fdb-ba53-b43d7951abb2
+        config: {}
+        dataType: NUMBER(3,0)
+        defaultValue: ""
+        description: ""
+        name: EMP_ID
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 0efa1ff8-c4e8-489e-bbd9-e10b780fc87a
+          stepCounter: 4bdc6e44-057a-4fdb-ba53-b43d7951abb2
+        config: {}
+        dataType: VARCHAR(16777216)
+        defaultValue: ""
+        description: ""
+        name: EMP_NAME
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 91d82bd8-ed47-40f1-89ad-71ba8afaa221
+          stepCounter: 4bdc6e44-057a-4fdb-ba53-b43d7951abb2
+        config: {}
+        dataType: NUMBER(3,0)
+        defaultValue: ""
+        description: ""
+        name: DEPT_ID
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 96cbb7fd-5a46-4825-9291-92a8250526bd
+          stepCounter: 4bdc6e44-057a-4fdb-ba53-b43d7951abb2
+        config: {}
+        dataType: NUMBER(5,0)
+        defaultValue: ""
+        description: ""
+        name: SALARY
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 4a5d803b-7c39-4f9a-b226-d9bd911af2a9
+          stepCounter: 4bdc6e44-057a-4fdb-ba53-b43d7951abb2
+        config: {}
+        dataType: DATE
+        defaultValue: ""
+        description: ""
+        name: JOIN_DATE
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: fecb4f2a-f1c7-4727-872b-fe2e7aaac740
+          stepCounter: 4bdc6e44-057a-4fdb-ba53-b43d7951abb2
+        config: {}
+        dataType: VARCHAR(16777216)
+        defaultValue: ""
+        description: ""
+        name: STATUS
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: a9091c3d-cd73-4f56-96fb-b5e101b03261
+          stepCounter: 4bdc6e44-057a-4fdb-ba53-b43d7951abb2
+        config: {}
+        dataType: TIMESTAMP_NTZ(9)
+        defaultValue: ""
+        description: ""
+        name: MODIFIED_DATE
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases: {}
+        customSQL:
+          customSQL: ""
+        dependencies: []
+        join:
+          joinCondition: ""
+        name: INFER_EMPLOYEE
+        noLinkRefs: []
+  name: INFER_EMPLOYEE
+  overrideSQL: false
+  schema: ""
+  sqlType: Snowflake-packages2:::299
+  type: sql
+  version: 1
+type: Node

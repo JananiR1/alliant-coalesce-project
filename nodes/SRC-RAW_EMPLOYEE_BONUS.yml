@@ -1,0 +1,243 @@
+fileVersion: 1
+id: 62d0a220-0ed2-4585-8eb3-ce68b60e78b0
+name: RAW_EMPLOYEE_BONUS
+operation:
+  config:
+    binformat: HEX
+    bytemark: true
+    columnmismatch: false
+    compression: ""
+    dateformat: ""
+    ddlCaseInsensitive: false
+    emptyfield: true
+    encoding: UTF8
+    enforceLength: ""
+    errornumber: ""
+    escapeenclosed: \134
+    escapeval: ""
+    externalURI: Enter external URI-Ex:s3://snowflake-docs
+    extlocation: false
+    fieldDelim: ","
+    fieldEnclosed: \042
+    fileFormatLoc: ""
+    fileFormatName: ""
+    fileFormatType: File Format Values
+    fileNames: EMPLOYEE_BONUS.csv
+    filePattern: ""
+    fileType: CSV
+    forceLoad: "TRUE"
+    inferschema: false
+    intextstage: true
+    loadUncertainFiles: ""
+    mulline: true
+    nullchar: ('\N')
+    onError: ""
+    parsehdr: true
+    parsehdr1: true
+    purgeBehavior: ""
+    recDelim: |+
+
+    replaceinvalidcharacters: true
+    returnFailedOnly: ""
+    sizeLimit: ""
+    skipBlankLines: false
+    skipHeader: "1"
+    stageName: STG_CSV_FILES
+    stageStorageLocationName: SRC
+    storageintegration: ""
+    stripouterarray: true
+    subfolder: ""
+    timeformat: ""
+    timestampformat: ""
+    trimSpace: false
+    truncateBefore: true
+    truncateColumns: ""
+    usevectscan: false
+  database: ""
+  deployEnabled: true
+  description: ""
+  isMultisource: false
+  locationName: SRC
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 6cce7039-d141-48e7-aa5a-c6ed942bc254
+          stepCounter: 62d0a220-0ed2-4585-8eb3-ce68b60e78b0
+        config: {}
+        dataType: NUMBER(3,0)
+        description: ""
+        name: EMP_ID
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 8238aa2c-e8ae-4bfa-8d80-8d455256fc29
+                stepCounter: eaa09075-58b9-4c97-81ff-b2b5b2e6808d
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 01fa7dab-c418-4eef-b729-ff5953bd76ce
+          stepCounter: 62d0a220-0ed2-4585-8eb3-ce68b60e78b0
+        config: {}
+        dataType: NUMBER(3,0)
+        description: ""
+        name: BONUS_ID
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: de1a5af4-f3b9-4f52-b5ae-83faf59980d8
+                stepCounter: eaa09075-58b9-4c97-81ff-b2b5b2e6808d
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: b5a38eec-c1c9-4323-921b-6134c4c1af60
+          stepCounter: 62d0a220-0ed2-4585-8eb3-ce68b60e78b0
+        config: {}
+        dataType: NUMBER(4,0)
+        description: ""
+        name: BONUS_AMOUNT
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: bf6fdab3-da31-4ee3-9322-4520c9a01586
+                stepCounter: eaa09075-58b9-4c97-81ff-b2b5b2e6808d
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 32071fe3-d16b-44dc-8ba0-9e60988d8c91
+          stepCounter: 62d0a220-0ed2-4585-8eb3-ce68b60e78b0
+        config: {}
+        dataType: DATE
+        description: ""
+        name: BONUS_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 03bbef93-2697-4024-9c52-b2fdeb750681
+                stepCounter: eaa09075-58b9-4c97-81ff-b2b5b2e6808d
+            transform: ""
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: c9b56edc-6f95-4146-96dc-e2bdd27a9b7e
+          stepCounter: 62d0a220-0ed2-4585-8eb3-ce68b60e78b0
+        config: {}
+        dataType: VARIANT
+        defaultValue: ""
+        description: ""
+        name: SRC
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: $1
+        sysJSON: true
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 4c3ad9fa-526c-4140-8f79-f958f013dd22
+          stepCounter: 62d0a220-0ed2-4585-8eb3-ce68b60e78b0
+        config: {}
+        dataType: TIMESTAMP_NTZ
+        defaultValue: ""
+        description: ""
+        name: LOAD_TIMESTAMP
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: current_timestamp()::timestamp_ntz
+        sysLdTs: true
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 00ea83fa-d97d-4a6d-a507-b265905be898
+          stepCounter: 62d0a220-0ed2-4585-8eb3-ce68b60e78b0
+        config: {}
+        dataType: STRING
+        defaultValue: ""
+        description: ""
+        name: FILENAME
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: METADATA$FILENAME
+        sysFlNm: true
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 5ff19837-809f-4a0e-b879-60bd4fcef6c2
+          stepCounter: 62d0a220-0ed2-4585-8eb3-ce68b60e78b0
+        config: {}
+        dataType: NUMBER
+        defaultValue: ""
+        description: ""
+        name: FILE_ROW_NUMBER
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: METADATA$FILE_ROW_NUMBER
+        sysFlRwNm: true
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: b7c1a43a-7c2c-4188-be81-84ff721fee58
+          stepCounter: 62d0a220-0ed2-4585-8eb3-ce68b60e78b0
+        config: {}
+        dataType: TIMESTAMP_NTZ
+        defaultValue: ""
+        description: ""
+        name: FILE_LAST_MODIFIED
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: METADATA$FILE_LAST_MODIFIED
+        sysFlLtMd: true
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: d29950c8-d7a9-4227-be51-3862edd28a53
+          stepCounter: 62d0a220-0ed2-4585-8eb3-ce68b60e78b0
+        config: {}
+        dataType: TIMESTAMP_NTZ
+        defaultValue: ""
+        description: ""
+        name: SCAN_TIME
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: METADATA$START_SCAN_TIME
+        sysFlScTm: true
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases:
+          INFER_EMPLOYEE_BONUS: eaa09075-58b9-4c97-81ff-b2b5b2e6808d
+        customSQL:
+          customSQL: ""
+        dependencies:
+          - locationName: SRC
+            nodeName: INFER_EMPLOYEE_BONUS
+        join:
+          joinCondition: FROM {{ ref('SRC', 'INFER_EMPLOYEE_BONUS') }} "INFER_EMPLOYEE_BONUS"
+        name: RAW_EMPLOYEE_BONUS
+        noLinkRefs: []
+  name: RAW_EMPLOYEE_BONUS
+  overrideSQL: false
+  schema: ""
+  sqlType: Snowflake-packages2:::324
+  type: sql
+  version: 1
+type: Node
