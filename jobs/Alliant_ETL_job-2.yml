@@ -1,0 +1,6 @@
+excludeSelector: ""
+fileVersion: 1
+id: "2"
+includeSelector: "{name:STG_*} OR +{name:STG_*}"
+name: Alliant_ETL_job
+type: Job
